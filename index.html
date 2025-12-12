@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Test Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        input, select, button { margin: 5px 0; display: block; }
+        table { width: 50%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #333; padding: 8px; text-align: left; }
+    </style>
+</head>
+<body>
+
+    <h1>UI Test Page</h1>
+
+    <h2>Form Elements</h2>
+    <label for="username">Username:</label>
+    <input type="text" id="username" placeholder="Enter username">
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" placeholder="Enter password">
+
+    <label>
+        <input type="checkbox" id="subscribe"> Subscribe to newsletter
+    </label>
+
+    <label for="country">Country:</label>
+    <select id="country">
+        <option value="">Select country</option>
+        <option value="us">United States</option>
+        <option value="uk">United Kingdom</option>
+        <option value="ca">Canada</option>
+    </select>
+
+    <button id="submitBtn">Submit</button>
+    <button id="resetBtn">Reset</button>
+
+    <h2>User Table</h2>
+    <table id="userTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Alice</td>
+                <td>alice@example.com</td>
+                <td><button class="editBtn">Edit</button></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Bob</td>
+                <td>bob@example.com</td>
+                <td><button class="editBtn">Edit</button></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Charlie</td>
+                <td>charlie@example.com</td>
+                <td><button class="editBtn">Edit</button></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
